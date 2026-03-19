@@ -1,0 +1,12 @@
+{
+  "ruledPages": true,
+  "defaultTheme": "night-stars",
+  "allowUserThemeChange": true,
+  "fontFamily": "default",
+  "fontColor": "#2a1808",
+  "fontSize": "medium",
+  "pageColor": "#f5eedd",
+  "pageTitleColor": "#3a2010",
+  "coverStyle": "maroon",
+  "ruleLineColor": "#4a6a8a"
+}

@@ -1,0 +1,85 @@
+{
+  "diaries": [
+    {
+      "diary": {
+        "id": "diary-001",
+        "slug": "gazal-e-gagan",
+        "title": "Gazal-E-Gagan",
+        "description": "A collection of heartfelt ghazals and poetry penned under the moonlit sky.",
+        "defaultTheme": "night-stars",
+        "activeVersion": "live",
+        "createdAt": "2026-01-01T00:00:00.000Z",
+        "updatedAt": "2026-03-19T00:00:00.000Z"
+      },
+      "versions": {
+        "live": [
+          {
+            "id": "poem-001",
+            "diaryId": "diary-001",
+            "title": "चाँदनी रात",
+            "content": "चाँदनी रात में तन्हा खड़ा हूँ,\nतेरी यादों का दरिया बहा हूँ।\nसितारे गिनता हूँ बार-बार,\nहर एक में तेरा चेहरा सजा हूँ।\n\nहवाएँ कहती हैं तेरा फ़साना,\nमैं सुनता हूँ, मैं सुनता हूँ दीवाना।\nये रात भी गुज़रेगी मगर,\nतेरे बिन अधूरा है ये ज़माना।",
+            "language": "hindi",
+            "defaultTheme": "night-stars",
+            "order": 1,
+            "createdAt": "2026-01-15T00:00:00.000Z",
+            "updatedAt": "2026-03-19T14:07:00.435Z",
+            "tag": "chandni-rat",
+            "textAlign": "center"
+          },
+          {
+            "id": "poem-002",
+            "diaryId": "diary-001",
+            "title": "बेक़रार दिल",
+            "content": "बेक़रार दिल की सुनो दास्तान,\nप्यार में जो हो गया बेज़ुबान।\nआँखों में समंदर, होठों पे सुकून,\nक्या करे ये दिल, है बड़ा मासूम।\n\nतेरी गली से गुज़रता हूँ रोज़,\nपर तुझसे कह न सकूँ ये अल्फ़ाज़।\nख़ामोश रहता हूँ, मुस्कुराता हूँ,\nइश्क़ में तेरे, ख़ुद को छुपाता हूँ।",
+            "language": "hindi",
+            "defaultTheme": "moonlit",
+            "order": 2,
+            "createdAt": "2026-02-01T00:00:00.000Z",
+            "updatedAt": "2026-02-01T00:00:00.000Z",
+            "tag": "बकरर-दल"
+          },
+          {
+            "id": "poem-003",
+            "diaryId": "diary-001",
+            "title": "Whispers of the Wind",
+            "content": "The wind whispers secrets through the trees,\nCarrying stories across the seven seas.\nEach leaf that dances, each petal that falls,\nEchoes the silence of forgotten halls.\n\n\n\n\n\nI stand beneath the amber sky tonight,\nSearching for words in fading twilight.\nThe stars remember what we chose to forget,\nA love that lingers with no regret.",
+            "language": "english",
+            "defaultTheme": "sunset",
+            "order": 3,
+            "createdAt": "2026-02-14T00:00:00.000Z",
+            "updatedAt": "2026-03-19T14:11:59.721Z",
+            "tag": "whispers-of-the-wind",
+            "textAlign": "left"
+          },
+          {
+            "id": "poem-004",
+            "diaryId": "diary-001",
+            "title": "बारिश का मौसम",
+            "content": "बारिश की बूँदें गिरतीं छत पर,\nयादें तेरी आतीं हैं इस पल भर।\nभीगी-भीगी शाम, अधूरी बात,\nतू नहीं है पास, है तन्हा रात।\n\nचाय का प्याला, किताब पुरानी,\nहर पन्ने में लिखी तेरी कहानी।\nबारिश थमेगी, ये पल भी जाएँगे,\nपर तेरी यादें कभी न मिटाएँगे।",
+            "language": "hindi",
+            "defaultTheme": "rain",
+            "order": 4,
+            "createdAt": "2026-03-01T00:00:00.000Z",
+            "updatedAt": "2026-03-19T14:11:54.168Z",
+            "tag": "बरश-क-मसम",
+            "textAlign": "left"
+          },
+          {
+            "id": "poem-005",
+            "diaryId": "diary-001",
+            "title": "Letters Unsent",
+            "content": "I wrote you letters I never sent,\nPages filled with words I never meant\nTo keep inside — yet here they stay,\nYellowed ink on paper, tucked away.\n\nEach one a chapter, each one a sigh,\nA thousand ways to say goodbye.\nBut none were right, and none were true,\nBecause no words can capture you.\n\nSo let them rest in this old chest,\nAmong the dreams I loved the best.",
+            "language": "english",
+            "defaultTheme": "vintage",
+            "order": 5,
+            "createdAt": "2026-03-10T00:00:00.000Z",
+            "updatedAt": "2026-03-10T00:00:00.000Z",
+            "tag": "letters-unsent"
+          }
+        ],
+        "backup": [],
+        "previous": []
+      }
+    }
+  ]
+}

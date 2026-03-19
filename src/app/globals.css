@@ -1,0 +1,76 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  overflow-x: hidden;
+  font-family: "Lora", serif;
+}
+
+.font-heading {
+  font-family: "Playfair Display", serif;
+}
+
+.font-body {
+  font-family: "Lora", serif;
+}
+
+.font-hindi {
+  font-family: "Noto Sans Devanagari", sans-serif;
+}
+
+/* Solid paper background on every react-pageflip page container */
+.stf__item {
+  background-color: var(--page-bg, #fefcf7) !important;
+}
+
+/*
+ * Cover page: normal block element (NOT position:absolute).
+ * Block divs are naturally 100% width of parent.
+ * height:100% fills the stf__item vertically.
+ * The dark gradient overlays the paper background completely.
+ */
+.cover-page {
+  background: var(--cover-bg, #1a0a02) !important;
+  height: 100% !important;
+  overflow: hidden;
+  position: relative;
+}
+
+/* Smooth GPU-accelerated flips */
+.stf__wrapper {
+  will-change: transform;
+}
+
+::-webkit-scrollbar { width: 5px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: rgba(139, 69, 19, 0.2); border-radius: 3px; }
+::-webkit-scrollbar-thumb:hover { background: rgba(139, 69, 19, 0.4); }
+
+.copy-protected {
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+  -webkit-touch-callout: none;
+}
+
+img {
+  -webkit-user-drag: none;
+  user-select: none;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-10px); }
+}
+
+.animate-float {
+  animation: float 4s ease-in-out infinite;
+}

@@ -1,0 +1,68 @@
+//dockercompose.yml
+
+version: "3.9"
+
+services:
+  # ── MongoDB ──
+  mongo:
+    image: mongo:7
+    container_name: gagan-mongo
+    restart: unless-stopped
+    ports:
+      - "27017:27017"
+    environment:
+      MONGO_INITDB_ROOT_USERNAME: ${MONGO_ROOT_USER:-gagan}
+      MONGO_INITDB_ROOT_PASSWORD: ${MONGO_ROOT_PASS:-gaganpass}
+    volumes:
+      - mongo-data:/data/db
+
+  # ── App (JSON mode — no MongoDB needed) ──
+  app-json:
+    build:
+      context: .
+      args:
+        STORAGE_MODE: json
+        ADMIN_USERNAME: ${ADMIN_USERNAME:-gagan}
+        ADMIN_PASSWORD: ${ADMIN_PASSWORD:-gagan123}
+        JWT_SECRET: ${JWT_SECRET:-change-me-in-production}
+    container_name: gagan-diary-json
+    restart: unless-stopped
+    ports:
+      - "3000:3000"
+    environment:
+      STORAGE_MODE: json
+      ADMIN_USERNAME: ${ADMIN_USERNAME:-gagan}
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD:-gagan123}
+      JWT_SECRET: ${JWT_SECRET:-change-me-in-production}
+    volumes:
+      - ./data:/app/data
+    profiles:
+      - json
+
+  # ── App (MongoDB mode) ──
+  app-mongo:
+    build:
+      context: .
+      args:
+        STORAGE_MODE: mongodb
+        MONGODB_URI: mongodb://${MONGO_ROOT_USER:-gagan}:${MONGO_ROOT_PASS:-gaganpass}@mongo:27017/gagan-diary?authSource=admin
+        ADMIN_USERNAME: ${ADMIN_USERNAME:-gagan}
+        ADMIN_PASSWORD: ${ADMIN_PASSWORD:-gagan123}
+        JWT_SECRET: ${JWT_SECRET:-change-me-in-production}
+    container_name: gagan-diary-mongo
+    restart: unless-stopped
+    ports:
+      - "3000:3000"
+    environment:
+      STORAGE_MODE: mongodb
+      MONGODB_URI: mongodb://${MONGO_ROOT_USER:-gagan}:${MONGO_ROOT_PASS:-gaganpass}@mongo:27017/gagan-diary?authSource=admin
+      ADMIN_USERNAME: ${ADMIN_USERNAME:-gagan}
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD:-gagan123}
+      JWT_SECRET: ${JWT_SECRET:-change-me-in-production}
+    depends_on:
+      - mongo
+    profiles:
+      - mongodb
+
+volumes:
+  mongo-data:
