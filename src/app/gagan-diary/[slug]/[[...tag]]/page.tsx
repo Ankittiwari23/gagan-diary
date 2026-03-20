@@ -63,7 +63,7 @@ export default function DiaryReaderPage() {
   const [settings, setSettings] = useState<SiteSettings>(defaultSettings);
   const [loading, setLoading] = useState(true);
   const [revealed, setRevealed] = useState(false);
-  const [reviewsOpen, setReviewsOpen] = useState(true);
+  const [reviewsOpen, setReviewsOpen] = useState(false);
 
   useEffect(() => {
     Promise.all([
